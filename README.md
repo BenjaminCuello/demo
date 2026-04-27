@@ -1,6 +1,6 @@
 # Planificador UCN (NestJS + React + Mongo)
 
-## Tecnologias
+## Tecnologiaswwww
 - Backend: NestJS + Mongoose + Axios + Swagger opcional + Helmet + rate limit
 - Frontend: React + Vite + Tailwind CSS
 - Base de datos: MongoDB
